@@ -1,0 +1,12 @@
+project:
+  name: fuzzy_factory_etl
+  timezone: "UTC"
+
+paths:
+  raw_dir: "data/raw"
+  clean_dir: "data/clean"
+  warehouse_path: "warehouse/warehouse.duckdb"
+
+load:
+  overwrite: true
+  parquet_compression: "zstd"
